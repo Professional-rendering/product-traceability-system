@@ -1,0 +1,42 @@
+﻿form input, form textarea, form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+form button {
+    background-color: #1f3c88;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: #16306d;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table th {
+    background-color: #1f3c88;
+    color: white;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: left;
+}
+
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
